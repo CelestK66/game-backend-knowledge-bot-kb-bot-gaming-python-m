@@ -1,0 +1,19 @@
+# game-backend-knowledge-bot-kb-bot-gaming-python-m
+
+> Typed Python knowledge bot for player assets, live events, and moderation operations
+
+## What this repository proves
+
+User outcome: Answers game operations questions with typed citations and explicit moderation priority.
+Use case: gaming knowledge bot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query, ai_compat.chat
+Runnable entry points: see README.md
+Verification sources: `tests/test_moderation_priority.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

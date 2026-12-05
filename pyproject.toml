@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-backend-knowledge-bot"
+version = "0.1.0"
+description = "Typed Python service for answering game backend questions from indexed team knowledge"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "openai>=1.60,<2",
+  "pydantic>=2.10,<3",
+  "requests>=2.32,<3",
+  "uvicorn>=0.34,<1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3,<9"]
+
+[tool.setuptools]
+py-modules = ["game_knowledge_bot", "infrai_gateway", "knowledge_records", "seed_knowledge"]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
